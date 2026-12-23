@@ -1,6 +1,6 @@
 ![Alaa Elbana — Senior Full-Stack Engineer](banner.png)
 
-I'm a senior full-stack engineer. For the past five years I've built production web platforms end to end: architecture, UI, payments, AI features, search, and the Linux servers they run on.
+I'm a senior full-stack engineer. I've been building with React and Node.js since 2022, and shipping production web platforms end to end since 2023: architecture, UI, payments, AI features, search, and the Linux servers they run on.
 
 I'm the lead engineer and technical partner at [Estajer](https://estajer.com), a bilingual (Arabic/English) rental marketplace in Saudi Arabia with white-label storefronts for rental shops. I own the architecture, lead the integrations with payment partners, and mentor two junior engineers.
 
